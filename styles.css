@@ -1,0 +1,127 @@
+/* Стилі з лабораторної роботи 3 */
+body {
+    background-color: aliceblue;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+h1 {
+    color: darkslategrey;
+    text-align: center;
+}
+h2 {
+    color: #2E4053;
+    border-bottom: 2px solid powderblue;
+    padding-bottom: 10px;
+}
+h3 {
+    color: #1A5276;
+}
+.intro-text {
+    color: darkslateblue;
+    text-align: justify;
+    line-height: 1.6;
+}
+.service-block {
+    background-color: white;
+    border: 1px solid powderblue;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px 0;
+}
+.service-button {
+    display: inline-block;
+    background-color: #3498DB;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.service-button:hover {
+    background-color: #2E86C1;
+}
+.conclusion {
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: darkslategrey;
+    margin-top: 30px;
+}
+
+/* НОВІ СТИЛІ ДЛЯ ЛАБОРАТОРНОЇ РОБОТИ 4 */
+
+/* Фон для сторінки портфоліо */
+.fon_image {
+    background-image: url(images/fon.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover; /* Змінено на cover для кращого відображення */
+    color: #333; /* Колір тексту для контрасту на фоні */
+}
+
+/* Блокова верстка портфоліо */
+.row {
+    margin-bottom: 15px;
+    text-align: center;
+}
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.portfolio {
+    width: 30%;
+    float: left;
+    padding: 10px;
+    box-sizing: border-box; /* Щоб padding не збільшував загальну ширину */
+}
+.portfolio img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Стиль для заголовку вартості */
+.price-header {
+    color: white !important; /* Перебиває попередні стилі h2 */
+    background-color: rgba(0, 0, 0, 0.7); /* Напівпрозорий чорний фон */
+    padding: 10px;
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    border: none; /* Прибирає нижню межу зі стилю h2 */
+    margin-top: 30px;
+}
+
+/* Стиль для тексту пропозиції */
+.offer-text {
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    margin: 30px 0;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #3498DB;
+}
+
+/* Стилі для таблиці */
+#t01 {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+#t01 th, #t01 td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+#t01 th {
+    color: white;
+    background-color: black;
+}
+#t01 tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+#t01 tr:hover {
+    background-color: #ddd;
+}
